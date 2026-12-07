@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06 10:24 JST",
- "date": "2026-12-06",
+ "updated": "2026-12-07 10:40 JST",
+ "date": "2026-12-07",
  "kaisai": true,
  "races": [
   {
@@ -10,73 +10,74 @@
    "boats": [
     {
      "teiban": "1",
-     "touban": "4508",
-     "name": "野間大樹",
+     "touban": "4033",
+     "name": "伊藤将吉",
      "grade": "A2",
-     "natl_rate": "5.11",
-     "motor": "78",
-     "motor2": "32.35",
-     "st_avg": "0.16(全国)",
-     "jiriki": 46,
+     "natl_rate": "6.07",
+     "motor": "24",
+     "motor2": "33.08",
+     "st_avg": "0.14(全国)",
+     "jiriki": 72,
      "badges": []
     },
     {
      "teiban": "2",
-     "touban": "4511",
-     "name": "中岡健人",
+     "touban": "5186",
+     "name": "遠藤圭吾",
      "grade": "B1",
-     "natl_rate": "4.23",
-     "motor": "82",
-     "motor2": "50.77",
+     "natl_rate": "4.84",
+     "motor": "26",
+     "motor2": "35.17",
      "badges": []
     },
     {
      "teiban": "3",
-     "touban": "3896",
-     "name": "上田洋平",
+     "touban": "3773",
+     "name": "津留浩一",
      "grade": "B1",
-     "natl_rate": "5.15",
-     "motor": "80",
-     "motor2": "32.89",
+     "natl_rate": "3.75",
+     "motor": "66",
+     "motor2": "36.11",
      "badges": []
     },
     {
      "teiban": "4",
-     "touban": "4180",
-     "name": "上野秀和",
-     "grade": "A2",
-     "natl_rate": "5.44",
-     "motor": "20",
-     "motor2": "33.33",
+     "touban": "3662",
+     "name": "大庭元明",
+     "grade": "B1",
+     "natl_rate": "5.07",
+     "motor": "14",
+     "motor2": "37.96",
      "badges": []
     },
     {
      "teiban": "5",
-     "touban": "5481",
-     "name": "阿久根芳",
+     "touban": "5235",
+     "name": "岩田凌",
      "grade": "B2",
-     "natl_rate": "1.29",
-     "motor": "29",
-     "motor2": "38.85",
-     "badges": []
+     "natl_rate": "4.05",
+     "motor": "70",
+     "motor2": "31.82",
+     "teiban_rate": 8,
+     "badges": [
+      "5低率"
+     ]
     },
     {
      "teiban": "6",
-     "touban": "4116",
-     "name": "川田正人",
-     "grade": "B1",
-     "natl_rate": "4.46",
-     "motor": "55",
-     "motor2": "36.72",
-     "teiban_rate": 18,
-     "badges": [
-      "6ヒモ外し●"
-     ]
+     "touban": "4134",
+     "name": "杉山貴博",
+     "grade": "A2",
+     "natl_rate": "6.08",
+     "motor": "50",
+     "motor2": "36.57",
+     "teiban_rate": 42,
+     "badges": []
     }
    ],
    "label": "イン堅め",
-   "policy": "基礎イン率76%。穴は控えめに。 6号艇は3着からも外して点数圧縮。",
-   "base_in1": 75.8,
+   "policy": "基礎イン率75%。穴は控えめに。",
+   "base_in1": 75.4,
    "score": 0,
    "flags": []
   },
@@ -87,68 +88,66 @@
    "boats": [
     {
      "teiban": "1",
-     "touban": "4359",
-     "name": "横川聖志",
-     "grade": "A2",
-     "natl_rate": "5.46",
-     "motor": "59",
-     "motor2": "37.86",
-     "st_avg": "0.13(当地)",
-     "jiriki": 52,
+     "touban": "4281",
+     "name": "大澤大夢",
+     "grade": "B1",
+     "natl_rate": "5.37",
+     "motor": "30",
+     "motor2": "38.58",
+     "st_avg": "0.15(全国)",
+     "jiriki": 54,
      "badges": []
     },
     {
      "teiban": "2",
-     "touban": "4850",
-     "name": "野中一平",
-     "grade": "A2",
-     "natl_rate": "6.88",
-     "motor": "72",
+     "touban": "3946",
+     "name": "赤岩善生",
+     "grade": "A1",
+     "natl_rate": "7.74",
+     "motor": "54",
      "motor2": "34.33",
      "badges": []
     },
     {
      "teiban": "3",
-     "touban": "4579",
-     "name": "中嶋健一",
+     "touban": "4508",
+     "name": "野間大樹",
      "grade": "A2",
-     "natl_rate": "6.25",
-     "motor": "71",
-     "motor2": "33.33",
+     "natl_rate": "5.11",
+     "motor": "78",
+     "motor2": "32.35",
      "badges": []
     },
     {
      "teiban": "4",
-     "touban": "3784",
-     "name": "中島友和",
+     "touban": "4892",
+     "name": "柴田直哉",
      "grade": "B1",
-     "natl_rate": "4.78",
-     "motor": "17",
-     "motor2": "32.12",
+     "natl_rate": "5.36",
+     "motor": "77",
+     "motor2": "36.03",
      "badges": []
     },
     {
      "teiban": "5",
-     "touban": "5443",
-     "name": "西村仁吾",
-     "grade": "B2",
-     "natl_rate": "1.72",
-     "motor": "36",
-     "motor2": "21.83",
-     "teiban_rate": 2,
-     "badges": [
-      "5低率"
-     ]
+     "touban": "4180",
+     "name": "上野秀和",
+     "grade": "A2",
+     "natl_rate": "5.44",
+     "motor": "20",
+     "motor2": "33.33",
+     "teiban_rate": 38,
+     "badges": []
     },
     {
      "teiban": "6",
-     "touban": "5331",
-     "name": "佐藤永梧",
+     "touban": "3313",
+     "name": "本吉正樹",
      "grade": "B1",
-     "natl_rate": "4.78",
-     "motor": "51",
-     "motor2": "32.87",
-     "teiban_rate": 22,
+     "natl_rate": "3.96",
+     "motor": "76",
+     "motor2": "32.37",
+     "teiban_rate": 12,
      "badges": [
       "6ヒモ外し●"
      ]
@@ -156,7 +155,7 @@
    ],
    "label": "イン受難ゾーン",
    "policy": "基礎イン率35%。アンチイン（頭2〜4）を検討する枠。 6号艇は3着からも外して点数圧縮。",
-   "base_in1": 35.4,
+   "base_in1": 35.2,
    "score": 0,
    "flags": []
   },
@@ -167,76 +166,74 @@
    "boats": [
     {
      "teiban": "1",
-     "touban": "3918",
-     "name": "深井利寿",
-     "grade": "A1",
-     "natl_rate": "7.15",
-     "motor": "18",
-     "motor2": "37.14",
-     "st_avg": "0.16(全国)",
-     "jiriki": 63,
+     "touban": "3930",
+     "name": "岸本隆",
+     "grade": "A2",
+     "natl_rate": "5.44",
+     "motor": "39",
+     "motor2": "21.90",
+     "st_avg": "0.14(全国)",
+     "jiriki": 59,
      "badges": []
     },
     {
      "teiban": "2",
-     "touban": "4200",
-     "name": "早川尚人",
+     "touban": "4423",
+     "name": "坂口貴彦",
      "grade": "B1",
-     "natl_rate": "4.89",
-     "motor": "81",
-     "motor2": "32.56",
+     "natl_rate": "5.14",
+     "motor": "16",
+     "motor2": "35.00",
      "badges": []
     },
     {
      "teiban": "3",
-     "touban": "3224",
-     "name": "栗山繁洋",
+     "touban": "5331",
+     "name": "佐藤永梧",
      "grade": "B1",
-     "natl_rate": "3.82",
-     "motor": "19",
-     "motor2": "33.59",
+     "natl_rate": "4.78",
+     "motor": "51",
+     "motor2": "32.87",
      "badges": []
     },
     {
      "teiban": "4",
-     "touban": "4637",
-     "name": "中田友也",
-     "grade": "A2",
-     "natl_rate": "5.46",
-     "motor": "12",
-     "motor2": "38.30",
+     "touban": "4216",
+     "name": "星栄爾",
+     "grade": "B1",
+     "natl_rate": "5.19",
+     "motor": "68",
+     "motor2": "30.30",
      "badges": []
     },
     {
      "teiban": "5",
-     "touban": "4083",
-     "name": "福島勇樹",
-     "grade": "A1",
-     "natl_rate": "6.28",
-     "motor": "58",
-     "motor2": "31.94",
-     "teiban_rate": 70,
-     "badges": [
-      "F2持ち"
-     ]
+     "touban": "4359",
+     "name": "横川聖志",
+     "grade": "A2",
+     "natl_rate": "5.46",
+     "motor": "59",
+     "motor2": "37.86",
+     "teiban_rate": 47,
+     "badges": []
     },
     {
      "teiban": "6",
-     "touban": "3773",
-     "name": "津留浩一",
+     "touban": "3852",
+     "name": "澤大介",
      "grade": "B1",
-     "natl_rate": "3.75",
-     "motor": "66",
-     "motor2": "36.11",
-     "teiban_rate": 8,
+     "natl_rate": "5.40",
+     "motor": "65",
+     "motor2": "39.26",
+     "teiban_rate": 24,
      "badges": [
       "6ヒモ外し●"
      ]
     }
    ],
    "label": "イン堅め",
-   "policy": "基礎イン率61%。穴は控えめに。 6号艇は3着からも外して点数圧縮。",
-   "base_in1": 61.2,
+   "policy": "基礎イン率62%。穴は控えめに。 6号艇は3着からも外して点数圧縮。",
+   "base_in1": 61.5,
    "score": 0,
    "flags": []
   },
@@ -247,419 +244,18 @@
    "boats": [
     {
      "teiban": "1",
-     "touban": "4640",
-     "name": "山ノ内雅",
-     "grade": "A2",
-     "natl_rate": "5.53",
-     "motor": "34",
-     "motor2": "34.06",
-     "st_avg": "0.15(全国)",
-     "jiriki": 59,
-     "badges": []
-    },
-    {
-     "teiban": "2",
-     "touban": "4164",
-     "name": "岩永節也",
-     "grade": "B1",
-     "natl_rate": "4.77",
-     "motor": "57",
-     "motor2": "38.46",
-     "badges": []
-    },
-    {
-     "teiban": "3",
-     "touban": "3852",
-     "name": "澤大介",
-     "grade": "B1",
-     "natl_rate": "5.40",
-     "motor": "65",
-     "motor2": "39.26",
-     "badges": []
-    },
-    {
-     "teiban": "4",
-     "touban": "4977",
-     "name": "馬野耀",
-     "grade": "A2",
-     "natl_rate": "6.17",
-     "motor": "15",
-     "motor2": "48.15",
-     "badges": []
-    },
-    {
-     "teiban": "5",
-     "touban": "5186",
-     "name": "遠藤圭吾",
-     "grade": "B1",
-     "natl_rate": "4.84",
-     "motor": "26",
-     "motor2": "35.17",
-     "teiban_rate": 10,
-     "badges": [
-      "5低率"
-     ]
-    },
-    {
-     "teiban": "6",
-     "touban": "4281",
-     "name": "大澤大夢",
-     "grade": "B1",
-     "natl_rate": "5.37",
-     "motor": "30",
-     "motor2": "38.58",
-     "teiban_rate": 22,
-     "badges": [
-      "6ヒモ外し●"
-     ]
-    }
-   ],
-   "label": "イン堅め",
-   "policy": "基礎イン率58%。穴は控えめに。 6号艇は3着からも外して点数圧縮。",
-   "base_in1": 58.2,
-   "score": 0,
-   "flags": []
-  },
-  {
-   "rno": 5,
-   "rname": "予選",
-   "deadline": "10:24",
-   "boats": [
-    {
-     "teiban": "1",
-     "touban": "4134",
-     "name": "杉山貴博",
-     "grade": "A2",
-     "natl_rate": "6.08",
-     "motor": "50",
-     "motor2": "36.57",
-     "st_avg": "0.15(全国)",
-     "jiriki": 53,
-     "badges": []
-    },
-    {
-     "teiban": "2",
-     "touban": "5208",
-     "name": "屋良龍紀",
-     "grade": "B1",
-     "natl_rate": "4.58",
-     "motor": "62",
-     "motor2": "32.03",
-     "badges": []
-    },
-    {
-     "teiban": "3",
-     "touban": "4216",
-     "name": "星栄爾",
-     "grade": "B1",
-     "natl_rate": "5.19",
-     "motor": "68",
-     "motor2": "30.30",
-     "badges": []
-    },
-    {
-     "teiban": "4",
-     "touban": "3946",
-     "name": "赤岩善生",
-     "grade": "A1",
-     "natl_rate": "7.74",
-     "motor": "54",
-     "motor2": "34.33",
-     "badges": []
-    },
-    {
-     "teiban": "5",
-     "touban": "5388",
-     "name": "佐野優都",
-     "grade": "B1",
-     "natl_rate": "4.11",
-     "motor": "22",
-     "motor2": "36.73",
-     "teiban_rate": 40,
-     "badges": []
-    },
-    {
-     "teiban": "6",
-     "touban": "5481",
-     "name": "阿久根芳",
-     "grade": "B2",
-     "natl_rate": "1.29",
-     "motor": "29",
-     "motor2": "38.85",
-     "badges": []
-    }
-   ],
-   "label": "中間",
-   "policy": "基礎率は平均圏。フラグ次第で判断。",
-   "base_in1": 40.1,
-   "score": 0,
-   "flags": []
-  },
-  {
-   "rno": 6,
-   "rname": "予選",
-   "deadline": "10:52",
-   "boats": [
-    {
-     "teiban": "1",
-     "touban": "3313",
-     "name": "本吉正樹",
-     "grade": "B1",
-     "natl_rate": "3.96",
-     "motor": "76",
-     "motor2": "32.37",
-     "st_avg": "0.17(全国)",
-     "jiriki": 40,
-     "badges": []
-    },
-    {
-     "teiban": "2",
-     "touban": "5037",
-     "name": "田頭虎親",
-     "grade": "B1",
-     "natl_rate": "5.94",
-     "motor": "38",
-     "motor2": "34.53",
-     "badges": []
-    },
-    {
-     "teiban": "3",
-     "touban": "3930",
-     "name": "岸本隆",
-     "grade": "A2",
-     "natl_rate": "5.44",
-     "motor": "39",
-     "motor2": "21.90",
-     "badges": []
-    },
-    {
-     "teiban": "4",
-     "touban": "4832",
-     "name": "権藤俊光",
-     "grade": "A1",
-     "natl_rate": "7.02",
-     "motor": "37",
-     "motor2": "42.86",
-     "badges": []
-    },
-    {
-     "teiban": "5",
-     "touban": "4432",
-     "name": "黄金井力",
-     "grade": "B1",
-     "natl_rate": "5.25",
-     "motor": "27",
-     "motor2": "30.50",
-     "teiban_rate": 50,
-     "badges": []
-    },
-    {
-     "teiban": "6",
-     "touban": "3662",
-     "name": "大庭元明",
-     "grade": "B1",
-     "natl_rate": "5.07",
-     "motor": "14",
-     "motor2": "37.96",
-     "teiban_rate": 22,
-     "badges": [
-      "6ヒモ外し●"
-     ]
-    }
-   ],
-   "label": "イン受難ゾーン",
-   "policy": "基礎イン率40%。アンチイン（頭2〜4）を検討する枠。 6号艇は3着からも外して点数圧縮。",
-   "base_in1": 39.5,
-   "score": 0,
-   "flags": []
-  },
-  {
-   "rno": 7,
-   "rname": "予選",
-   "deadline": "11:20",
-   "boats": [
-    {
-     "teiban": "1",
-     "touban": "3784",
-     "name": "中島友和",
-     "grade": "B1",
-     "natl_rate": "4.78",
-     "motor": "17",
-     "motor2": "32.12",
-     "st_avg": "0.16(全国)",
-     "jiriki": 48,
-     "badges": []
-    },
-    {
-     "teiban": "2",
-     "touban": "4892",
-     "name": "柴田直哉",
-     "grade": "B1",
-     "natl_rate": "5.36",
-     "motor": "77",
-     "motor2": "36.03",
-     "badges": []
-    },
-    {
-     "teiban": "3",
-     "touban": "4200",
-     "name": "早川尚人",
-     "grade": "B1",
-     "natl_rate": "4.89",
-     "motor": "81",
-     "motor2": "32.56",
-     "badges": []
-    },
-    {
-     "teiban": "4",
-     "touban": "4511",
-     "name": "中岡健人",
-     "grade": "B1",
-     "natl_rate": "4.23",
-     "motor": "82",
-     "motor2": "50.77",
-     "badges": []
-    },
-    {
-     "teiban": "5",
      "touban": "4748",
      "name": "渡邉雄朗",
      "grade": "A1",
      "natl_rate": "6.25",
      "motor": "84",
      "motor2": "19.86",
-     "teiban_rate": 55,
+     "st_avg": "0.15(全国)",
+     "jiriki": 60,
      "badges": []
-    },
-    {
-     "teiban": "6",
-     "touban": "4033",
-     "name": "伊藤将吉",
-     "grade": "A2",
-     "natl_rate": "6.07",
-     "motor": "24",
-     "motor2": "33.08",
-     "teiban_rate": 38,
-     "badges": []
-    }
-   ],
-   "label": "イン受難ゾーン",
-   "policy": "基礎イン率39%。アンチイン（頭2〜4）を検討する枠。",
-   "base_in1": 38.6,
-   "score": 0,
-   "flags": []
-  },
-  {
-   "rno": 8,
-   "rname": "予選",
-   "deadline": "11:47",
-   "boats": [
-    {
-     "teiban": "1",
-     "touban": "3852",
-     "name": "澤大介",
-     "grade": "B1",
-     "natl_rate": "5.40",
-     "motor": "65",
-     "motor2": "39.26",
-     "st_avg": "0.18(全国)",
-     "jiriki": 49,
-     "badges": [
-      "ST遅れ"
-     ]
     },
     {
      "teiban": "2",
-     "touban": "3641",
-     "name": "一瀬明",
-     "grade": "A1",
-     "natl_rate": "6.16",
-     "motor": "11",
-     "motor2": "41.04",
-     "badges": []
-    },
-    {
-     "teiban": "3",
-     "touban": "4637",
-     "name": "中田友也",
-     "grade": "A2",
-     "natl_rate": "5.46",
-     "motor": "12",
-     "motor2": "38.30",
-     "badges": []
-    },
-    {
-     "teiban": "4",
-     "touban": "5235",
-     "name": "岩田凌",
-     "grade": "B2",
-     "natl_rate": "4.05",
-     "motor": "70",
-     "motor2": "31.82",
-     "badges": []
-    },
-    {
-     "teiban": "5",
-     "touban": "4423",
-     "name": "坂口貴彦",
-     "grade": "B1",
-     "natl_rate": "5.14",
-     "motor": "16",
-     "motor2": "35.00",
-     "teiban_rate": 32,
-     "badges": []
-    },
-    {
-     "teiban": "6",
-     "touban": "3896",
-     "name": "上田洋平",
-     "grade": "B1",
-     "natl_rate": "5.15",
-     "motor": "80",
-     "motor2": "32.89",
-     "teiban_rate": 35,
-     "badges": []
-    }
-   ],
-   "label": "イン受難ゾーン",
-   "policy": "基礎イン率38%。アンチイン（頭2〜4）を検討する枠。",
-   "base_in1": 38.1,
-   "score": 1,
-   "flags": [
-    "1号艇ST遅れ 0.18(全国)"
-   ]
-  },
-  {
-   "rno": 9,
-   "rname": "特賞",
-   "deadline": "12:21",
-   "boats": [
-    {
-     "teiban": "1",
-     "touban": "3224",
-     "name": "栗山繁洋",
-     "grade": "B1",
-     "natl_rate": "3.82",
-     "motor": "19",
-     "motor2": "33.59",
-     "st_avg": "0.18(全国)",
-     "jiriki": 45,
-     "badges": [
-      "ST遅れ"
-     ]
-    },
-    {
-     "teiban": "2",
-     "touban": "5388",
-     "name": "佐野優都",
-     "grade": "B1",
-     "natl_rate": "4.11",
-     "motor": "22",
-     "motor2": "36.73",
-     "badges": []
-    },
-    {
-     "teiban": "3",
      "touban": "5290",
      "name": "坂本一真",
      "grade": "B1",
@@ -671,24 +267,263 @@
      ]
     },
     {
+     "teiban": "3",
+     "touban": "4164",
+     "name": "岩永節也",
+     "grade": "B1",
+     "natl_rate": "4.77",
+     "motor": "57",
+     "motor2": "38.46",
+     "badges": []
+    },
+    {
      "teiban": "4",
-     "touban": "4508",
-     "name": "野間大樹",
-     "grade": "A2",
-     "natl_rate": "5.11",
-     "motor": "78",
-     "motor2": "32.35",
+     "touban": "5208",
+     "name": "屋良龍紀",
+     "grade": "B1",
+     "natl_rate": "4.58",
+     "motor": "62",
+     "motor2": "32.03",
      "badges": []
     },
     {
      "teiban": "5",
-     "touban": "4640",
-     "name": "山ノ内雅",
+     "touban": "4637",
+     "name": "中田友也",
      "grade": "A2",
-     "natl_rate": "5.53",
-     "motor": "34",
-     "motor2": "34.06",
-     "teiban_rate": 49,
+     "natl_rate": "5.46",
+     "motor": "12",
+     "motor2": "38.30",
+     "teiban_rate": 27,
+     "badges": []
+    },
+    {
+     "teiban": "6",
+     "touban": "4579",
+     "name": "中嶋健一",
+     "grade": "A2",
+     "natl_rate": "6.25",
+     "motor": "71",
+     "motor2": "33.33",
+     "teiban_rate": 42,
+     "badges": []
+    }
+   ],
+   "label": "イン堅め",
+   "policy": "基礎イン率58%。穴は控えめに。",
+   "base_in1": 58.4,
+   "score": 0,
+   "flags": []
+  },
+  {
+   "rno": 5,
+   "rname": "予選",
+   "deadline": "10:22",
+   "boats": [
+    {
+     "teiban": "1",
+     "touban": "3641",
+     "name": "一瀬明",
+     "grade": "A1",
+     "natl_rate": "6.16",
+     "motor": "11",
+     "motor2": "41.04",
+     "st_avg": "0.17(全国)",
+     "jiriki": 67,
+     "badges": []
+    },
+    {
+     "teiban": "2",
+     "touban": "5235",
+     "name": "岩田凌",
+     "grade": "B2",
+     "natl_rate": "4.05",
+     "motor": "70",
+     "motor2": "31.82",
+     "badges": []
+    },
+    {
+     "teiban": "3",
+     "touban": "4511",
+     "name": "中岡健人",
+     "grade": "B1",
+     "natl_rate": "4.23",
+     "motor": "82",
+     "motor2": "50.77",
+     "badges": []
+    },
+    {
+     "teiban": "4",
+     "touban": "3918",
+     "name": "深井利寿",
+     "grade": "A1",
+     "natl_rate": "7.15",
+     "motor": "18",
+     "motor2": "37.14",
+     "badges": []
+    },
+    {
+     "teiban": "5",
+     "touban": "5037",
+     "name": "田頭虎親",
+     "grade": "B1",
+     "natl_rate": "5.94",
+     "motor": "38",
+     "motor2": "34.53",
+     "teiban_rate": 40,
+     "badges": []
+    },
+    {
+     "teiban": "6",
+     "touban": "4977",
+     "name": "馬野耀",
+     "grade": "A2",
+     "natl_rate": "6.17",
+     "motor": "15",
+     "motor2": "48.15",
+     "teiban_rate": 38,
+     "badges": []
+    }
+   ],
+   "label": "イン受難ゾーン",
+   "policy": "基礎イン率40%。アンチイン（頭2〜4）を検討する枠。",
+   "base_in1": 39.9,
+   "score": 0,
+   "flags": []
+  },
+  {
+   "rno": 6,
+   "rname": "予選",
+   "deadline": "10:51",
+   "boats": [
+    {
+     "teiban": "1",
+     "touban": "4116",
+     "name": "川田正人",
+     "grade": "B1",
+     "natl_rate": "4.46",
+     "motor": "55",
+     "motor2": "36.72",
+     "st_avg": "0.16(当地)",
+     "jiriki": 45,
+     "badges": []
+    },
+    {
+     "teiban": "2",
+     "touban": "4432",
+     "name": "黄金井力",
+     "grade": "B1",
+     "natl_rate": "5.25",
+     "motor": "27",
+     "motor2": "30.50",
+     "badges": []
+    },
+    {
+     "teiban": "3",
+     "touban": "3313",
+     "name": "本吉正樹",
+     "grade": "B1",
+     "natl_rate": "3.96",
+     "motor": "76",
+     "motor2": "32.37",
+     "badges": []
+    },
+    {
+     "teiban": "4",
+     "touban": "4200",
+     "name": "早川尚人",
+     "grade": "B1",
+     "natl_rate": "4.89",
+     "motor": "81",
+     "motor2": "32.56",
+     "badges": []
+    },
+    {
+     "teiban": "5",
+     "touban": "4033",
+     "name": "伊藤将吉",
+     "grade": "A2",
+     "natl_rate": "6.07",
+     "motor": "24",
+     "motor2": "33.08",
+     "teiban_rate": 44,
+     "badges": []
+    },
+    {
+     "teiban": "6",
+     "touban": "4083",
+     "name": "福島勇樹",
+     "grade": "A1",
+     "natl_rate": "6.28",
+     "motor": "58",
+     "motor2": "31.94",
+     "teiban_rate": 54,
+     "badges": [
+      "F2持ち"
+     ]
+    }
+   ],
+   "label": "イン受難ゾーン",
+   "policy": "基礎イン率39%。アンチイン（頭2〜4）を検討する枠。",
+   "base_in1": 39.3,
+   "score": 0,
+   "flags": []
+  },
+  {
+   "rno": 7,
+   "rname": "予選",
+   "deadline": "11:21",
+   "boats": [
+    {
+     "teiban": "1",
+     "touban": "5388",
+     "name": "佐野優都",
+     "grade": "B1",
+     "natl_rate": "4.11",
+     "motor": "22",
+     "motor2": "36.73",
+     "jiriki": 56,
+     "badges": []
+    },
+    {
+     "teiban": "2",
+     "touban": "4134",
+     "name": "杉山貴博",
+     "grade": "A2",
+     "natl_rate": "6.08",
+     "motor": "50",
+     "motor2": "36.57",
+     "badges": []
+    },
+    {
+     "teiban": "3",
+     "touban": "4423",
+     "name": "坂口貴彦",
+     "grade": "B1",
+     "natl_rate": "5.14",
+     "motor": "16",
+     "motor2": "35.00",
+     "badges": []
+    },
+    {
+     "teiban": "4",
+     "touban": "4281",
+     "name": "大澤大夢",
+     "grade": "B1",
+     "natl_rate": "5.37",
+     "motor": "30",
+     "motor2": "38.58",
+     "badges": []
+    },
+    {
+     "teiban": "5",
+     "touban": "4832",
+     "name": "権藤俊光",
+     "grade": "A1",
+     "natl_rate": "7.02",
+     "motor": "37",
+     "motor2": "42.86",
+     "teiban_rate": 54,
      "badges": []
     },
     {
@@ -706,120 +541,30 @@
     }
    ],
    "label": "イン受難ゾーン",
-   "policy": "基礎イン率36%。アンチイン（頭2〜4）を検討する枠。 6号艇は3着からも外して点数圧縮。",
-   "base_in1": 36.4,
-   "score": 1,
-   "flags": [
-    "1号艇ST遅れ 0.18(全国)"
-   ]
-  },
-  {
-   "rno": 10,
-   "rname": "特賞",
-   "deadline": "12:51",
-   "boats": [
-    {
-     "teiban": "1",
-     "touban": "4216",
-     "name": "星栄爾",
-     "grade": "B1",
-     "natl_rate": "5.19",
-     "motor": "68",
-     "motor2": "30.30",
-     "st_avg": "0.13(全国)",
-     "jiriki": 53,
-     "badges": []
-    },
-    {
-     "teiban": "2",
-     "touban": "4116",
-     "name": "川田正人",
-     "grade": "B1",
-     "natl_rate": "4.46",
-     "motor": "55",
-     "motor2": "36.72",
-     "badges": []
-    },
-    {
-     "teiban": "3",
-     "touban": "5037",
-     "name": "田頭虎親",
-     "grade": "B1",
-     "natl_rate": "5.94",
-     "motor": "38",
-     "motor2": "34.53",
-     "badges": []
-    },
-    {
-     "teiban": "4",
-     "touban": "4579",
-     "name": "中嶋健一",
-     "grade": "A2",
-     "natl_rate": "6.25",
-     "motor": "71",
-     "motor2": "33.33",
-     "badges": []
-    },
-    {
-     "teiban": "5",
-     "touban": "4164",
-     "name": "岩永節也",
-     "grade": "B1",
-     "natl_rate": "4.77",
-     "motor": "57",
-     "motor2": "38.46",
-     "teiban_rate": 28,
-     "badges": []
-    },
-    {
-     "teiban": "6",
-     "touban": "4083",
-     "name": "福島勇樹",
-     "grade": "A1",
-     "natl_rate": "6.28",
-     "motor": "58",
-     "motor2": "31.94",
-     "teiban_rate": 55,
-     "badges": [
-      "F2持ち"
-     ]
-    }
-   ],
-   "label": "中間",
-   "policy": "基礎率は平均圏。フラグ次第で判断。",
-   "base_in1": 46.6,
+   "policy": "基礎イン率39%。アンチイン（頭2〜4）を検討する枠。 6号艇は3着からも外して点数圧縮。",
+   "base_in1": 39.0,
    "score": 0,
    "flags": []
   },
   {
-   "rno": 11,
-   "rname": "特選",
-   "deadline": "13:30",
+   "rno": 8,
+   "rname": "予選",
+   "deadline": "11:55",
    "boats": [
     {
      "teiban": "1",
-     "touban": "4977",
-     "name": "馬野耀",
-     "grade": "A2",
-     "natl_rate": "6.17",
-     "motor": "15",
-     "motor2": "48.15",
+     "touban": "3896",
+     "name": "上田洋平",
+     "grade": "B1",
+     "natl_rate": "5.15",
+     "motor": "80",
+     "motor2": "32.89",
      "st_avg": "0.15(全国)",
-     "jiriki": 61,
+     "jiriki": 49,
      "badges": []
     },
     {
      "teiban": "2",
-     "touban": "4033",
-     "name": "伊藤将吉",
-     "grade": "A2",
-     "natl_rate": "6.07",
-     "motor": "24",
-     "motor2": "33.08",
-     "badges": []
-    },
-    {
-     "teiban": "3",
      "touban": "4180",
      "name": "上野秀和",
      "grade": "A2",
@@ -829,63 +574,176 @@
      "badges": []
     },
     {
-     "teiban": "4",
-     "touban": "4359",
-     "name": "横川聖志",
+     "teiban": "3",
+     "touban": "4640",
+     "name": "山ノ内雅",
      "grade": "A2",
-     "natl_rate": "5.46",
-     "motor": "59",
-     "motor2": "37.86",
+     "natl_rate": "5.53",
+     "motor": "34",
+     "motor2": "34.06",
+     "badges": []
+    },
+    {
+     "teiban": "4",
+     "touban": "5186",
+     "name": "遠藤圭吾",
+     "grade": "B1",
+     "natl_rate": "4.84",
+     "motor": "26",
+     "motor2": "35.17",
      "badges": []
     },
     {
      "teiban": "5",
-     "touban": "4134",
-     "name": "杉山貴博",
-     "grade": "A2",
-     "natl_rate": "6.08",
-     "motor": "50",
-     "motor2": "36.57",
-     "teiban_rate": 40,
-     "badges": []
+     "touban": "5290",
+     "name": "坂本一真",
+     "grade": "B1",
+     "natl_rate": "4.90",
+     "motor": "63",
+     "motor2": "31.97",
+     "teiban_rate": 23,
+     "badges": [
+      "F1持ち",
+      "5低率"
+     ]
     },
     {
      "teiban": "6",
+     "touban": "3784",
+     "name": "中島友和",
+     "grade": "B1",
+     "natl_rate": "4.78",
+     "motor": "17",
+     "motor2": "32.12",
+     "teiban_rate": 10,
+     "badges": [
+      "6ヒモ外し●"
+     ]
+    }
+   ],
+   "label": "イン受難ゾーン",
+   "policy": "基礎イン率38%。アンチイン（頭2〜4）を検討する枠。 6号艇は3着からも外して点数圧縮。",
+   "base_in1": 37.9,
+   "score": 0,
+   "flags": []
+  },
+  {
+   "rno": 9,
+   "rname": "特賞",
+   "deadline": "12:29",
+   "boats": [
+    {
+     "teiban": "1",
+     "touban": "3773",
+     "name": "津留浩一",
+     "grade": "B1",
+     "natl_rate": "3.75",
+     "motor": "66",
+     "motor2": "36.11",
+     "st_avg": "0.17(全国)",
+     "jiriki": 44,
+     "badges": []
+    },
+    {
+     "teiban": "2",
+     "touban": "4977",
+     "name": "馬野耀",
+     "grade": "A2",
+     "natl_rate": "6.17",
+     "motor": "15",
+     "motor2": "48.15",
+     "badges": []
+    },
+    {
+     "teiban": "3",
+     "touban": "4892",
+     "name": "柴田直哉",
+     "grade": "B1",
+     "natl_rate": "5.36",
+     "motor": "77",
+     "motor2": "36.03",
+     "badges": []
+    },
+    {
+     "teiban": "4",
      "touban": "3930",
      "name": "岸本隆",
      "grade": "A2",
      "natl_rate": "5.44",
      "motor": "39",
      "motor2": "21.90",
-     "teiban_rate": 26,
      "badges": []
+    },
+    {
+     "teiban": "5",
+     "touban": "5208",
+     "name": "屋良龍紀",
+     "grade": "B1",
+     "natl_rate": "4.58",
+     "motor": "62",
+     "motor2": "32.03",
+     "teiban_rate": 36,
+     "badges": []
+    },
+    {
+     "teiban": "6",
+     "touban": "5481",
+     "name": "阿久根芳",
+     "grade": "B2",
+     "natl_rate": "1.29",
+     "motor": "29",
+     "motor2": "38.85",
+     "teiban_rate": 0,
+     "badges": [
+      "6ヒモ外し●"
+     ]
     }
    ],
-   "label": "イン堅め",
-   "policy": "基礎イン率62%。穴は控えめに。",
-   "base_in1": 61.9,
+   "label": "イン受難ゾーン",
+   "policy": "基礎イン率36%。アンチイン（頭2〜4）を検討する枠。 6号艇は3着からも外して点数圧縮。",
+   "base_in1": 36.2,
    "score": 0,
    "flags": []
   },
   {
-   "rno": 12,
-   "rname": "ドリーム戦",
-   "deadline": "14:10",
+   "rno": 10,
+   "rname": "特賞",
+   "deadline": "13:00",
    "boats": [
     {
      "teiban": "1",
-     "touban": "3946",
-     "name": "赤岩善生",
-     "grade": "A1",
-     "natl_rate": "7.74",
-     "motor": "54",
-     "motor2": "34.33",
-     "st_avg": "0.14(全国)",
-     "jiriki": 67,
+     "touban": "3662",
+     "name": "大庭元明",
+     "grade": "B1",
+     "natl_rate": "5.07",
+     "motor": "14",
+     "motor2": "37.96",
+     "st_avg": "0.16(全国)",
+     "jiriki": 50,
      "badges": []
     },
     {
      "teiban": "2",
+     "touban": "5331",
+     "name": "佐藤永梧",
+     "grade": "B1",
+     "natl_rate": "4.78",
+     "motor": "51",
+     "motor2": "32.87",
+     "badges": []
+    },
+    {
+     "teiban": "3",
+     "touban": "4116",
+     "name": "川田正人",
+     "grade": "B1",
+     "natl_rate": "4.46",
+     "motor": "55",
+     "motor2": "36.72",
+     "badges": []
+    },
+    {
+     "teiban": "4",
      "touban": "4748",
      "name": "渡邉雄朗",
      "grade": "A1",
@@ -895,51 +753,189 @@
      "badges": []
     },
     {
-     "teiban": "3",
-     "touban": "4832",
-     "name": "権藤俊光",
-     "grade": "A1",
-     "natl_rate": "7.02",
-     "motor": "37",
-     "motor2": "42.86",
-     "badges": []
-    },
-    {
-     "teiban": "4",
-     "touban": "3641",
-     "name": "一瀬明",
-     "grade": "A1",
-     "natl_rate": "6.16",
-     "motor": "11",
-     "motor2": "41.04",
-     "badges": []
-    },
-    {
      "teiban": "5",
+     "touban": "3946",
+     "name": "赤岩善生",
+     "grade": "A1",
+     "natl_rate": "7.74",
+     "motor": "54",
+     "motor2": "34.33",
+     "teiban_rate": 59,
+     "badges": []
+    },
+    {
+     "teiban": "6",
+     "touban": "3224",
+     "name": "栗山繁洋",
+     "grade": "B1",
+     "natl_rate": "3.82",
+     "motor": "19",
+     "motor2": "33.59",
+     "teiban_rate": 14,
+     "badges": [
+      "6ヒモ外し●"
+     ]
+    }
+   ],
+   "label": "中間",
+   "policy": "基礎率は平均圏。フラグ次第で判断。 6号艇は3着からも外して点数圧縮。",
+   "base_in1": 46.9,
+   "score": 0,
+   "flags": []
+  },
+  {
+   "rno": 11,
+   "rname": "特選",
+   "deadline": "13:31",
+   "boats": [
+    {
+     "teiban": "1",
+     "touban": "4579",
+     "name": "中嶋健一",
+     "grade": "A2",
+     "natl_rate": "6.25",
+     "motor": "71",
+     "motor2": "33.33",
+     "st_avg": "0.15(全国)",
+     "jiriki": 69,
+     "badges": []
+    },
+    {
+     "teiban": "2",
      "touban": "3918",
      "name": "深井利寿",
      "grade": "A1",
      "natl_rate": "7.15",
      "motor": "18",
      "motor2": "37.14",
-     "teiban_rate": 63,
      "badges": []
     },
     {
-     "teiban": "6",
-     "touban": "4850",
-     "name": "野中一平",
+     "teiban": "3",
+     "touban": "4359",
+     "name": "横川聖志",
      "grade": "A2",
-     "natl_rate": "6.88",
-     "motor": "72",
-     "motor2": "34.33",
-     "teiban_rate": 40,
+     "natl_rate": "5.46",
+     "motor": "59",
+     "motor2": "37.86",
+     "badges": []
+    },
+    {
+     "teiban": "4",
+     "touban": "5388",
+     "name": "佐野優都",
+     "grade": "B1",
+     "natl_rate": "4.11",
+     "motor": "22",
+     "motor2": "36.73",
+     "badges": []
+    },
+    {
+     "teiban": "5",
+     "touban": "4083",
+     "name": "福島勇樹",
+     "grade": "A1",
+     "natl_rate": "6.28",
+     "motor": "58",
+     "motor2": "31.94",
+     "teiban_rate": 69,
+     "badges": [
+      "F2持ち"
+     ]
+    },
+    {
+     "teiban": "6",
+     "touban": "4508",
+     "name": "野間大樹",
+     "grade": "A2",
+     "natl_rate": "5.11",
+     "motor": "78",
+     "motor2": "32.35",
+     "teiban_rate": 48,
      "badges": []
     }
    ],
    "label": "イン堅め",
-   "policy": "基礎イン率68%。穴は控えめに。",
-   "base_in1": 67.6,
+   "policy": "基礎イン率62%。穴は控えめに。",
+   "base_in1": 62.1,
+   "score": 0,
+   "flags": []
+  },
+  {
+   "rno": 12,
+   "rname": "特選",
+   "deadline": "14:10",
+   "boats": [
+    {
+     "teiban": "1",
+     "touban": "4832",
+     "name": "権藤俊光",
+     "grade": "A1",
+     "natl_rate": "7.02",
+     "motor": "37",
+     "motor2": "42.86",
+     "st_avg": "0.14(全国)",
+     "jiriki": 68,
+     "badges": []
+    },
+    {
+     "teiban": "2",
+     "touban": "4637",
+     "name": "中田友也",
+     "grade": "A2",
+     "natl_rate": "5.46",
+     "motor": "12",
+     "motor2": "38.30",
+     "badges": []
+    },
+    {
+     "teiban": "3",
+     "touban": "4432",
+     "name": "黄金井力",
+     "grade": "B1",
+     "natl_rate": "5.25",
+     "motor": "27",
+     "motor2": "30.50",
+     "badges": []
+    },
+    {
+     "teiban": "4",
+     "touban": "4640",
+     "name": "山ノ内雅",
+     "grade": "A2",
+     "natl_rate": "5.53",
+     "motor": "34",
+     "motor2": "34.06",
+     "badges": []
+    },
+    {
+     "teiban": "5",
+     "touban": "3641",
+     "name": "一瀬明",
+     "grade": "A1",
+     "natl_rate": "6.16",
+     "motor": "11",
+     "motor2": "41.04",
+     "teiban_rate": 54,
+     "badges": []
+    },
+    {
+     "teiban": "6",
+     "touban": "4216",
+     "name": "星栄爾",
+     "grade": "B1",
+     "natl_rate": "5.19",
+     "motor": "68",
+     "motor2": "30.30",
+     "teiban_rate": 17,
+     "badges": [
+      "6ヒモ外し●"
+     ]
+    }
+   ],
+   "label": "イン堅め",
+   "policy": "基礎イン率67%。穴は控えめに。 6号艇は3着からも外して点数圧縮。",
+   "base_in1": 67.2,
    "score": 0,
    "flags": []
   }
@@ -947,75 +943,75 @@
  "rno_table": [
   {
    "rno": 1,
-   "n": 178,
-   "in1": 75.8,
-   "man": 13.5
+   "n": 179,
+   "in1": 75.4,
+   "man": 14.0
   },
   {
    "rno": 2,
-   "n": 178,
-   "in1": 35.4,
-   "man": 23.0
+   "n": 179,
+   "in1": 35.2,
+   "man": 22.9
   },
   {
    "rno": 3,
-   "n": 178,
-   "in1": 61.2,
+   "n": 179,
+   "in1": 61.5,
    "man": 14.0
   },
   {
    "rno": 4,
-   "n": 177,
-   "in1": 58.2,
-   "man": 20.9
+   "n": 178,
+   "in1": 58.4,
+   "man": 20.8
   },
   {
    "rno": 5,
-   "n": 177,
-   "in1": 40.1,
-   "man": 16.5
+   "n": 178,
+   "in1": 39.9,
+   "man": 16.4
   },
   {
    "rno": 6,
-   "n": 177,
-   "in1": 39.5,
-   "man": 19.2
+   "n": 178,
+   "in1": 39.3,
+   "man": 19.7
   },
   {
    "rno": 7,
-   "n": 176,
-   "in1": 38.6,
+   "n": 177,
+   "in1": 39.0,
    "man": 13.6
   },
   {
    "rno": 8,
-   "n": 176,
-   "in1": 38.1,
-   "man": 22.9
+   "n": 177,
+   "in1": 37.9,
+   "man": 23.3
   },
   {
    "rno": 9,
-   "n": 176,
-   "in1": 36.4,
-   "man": 22.7
+   "n": 177,
+   "in1": 36.2,
+   "man": 22.6
   },
   {
    "rno": 10,
-   "n": 176,
-   "in1": 46.6,
-   "man": 18.2
+   "n": 177,
+   "in1": 46.9,
+   "man": 18.1
   },
   {
    "rno": 11,
-   "n": 176,
-   "in1": 61.9,
-   "man": 19.3
+   "n": 177,
+   "in1": 62.1,
+   "man": 19.2
   },
   {
    "rno": 12,
-   "n": 176,
-   "in1": 67.6,
-   "man": 18.2
+   "n": 177,
+   "in1": 67.2,
+   "man": 18.6
   }
  ],
  "kikaku_table": {
@@ -1040,6 +1036,6 @@
    "man": 19.3
   }
  },
- "nichime": 1,
+ "nichime": 2,
  "title": "第１１回阿波金剛ＩＴソリューションカップ競走"
 }
