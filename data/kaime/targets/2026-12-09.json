@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T13:52:59+09:00",
+ "bfile_ok": true,
+ "races": [
+  {
+   "jcd": "02",
+   "venue": "戸田",
+   "race": 1,
+   "deadline": "10:45",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    4.33,
+    4.91,
+    5.29,
+    4.53,
+    1.12,
+    3.49
+   ],
+   "outer_top3": [
+    3,
+    2,
+    4
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "TOD-A"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": true,
+    "odds2t": false,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "02",
+   "venue": "戸田",
+   "race": 2,
+   "deadline": "11:12",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 6,
+   "boat_win": [
+    1.95,
+    3.88,
+    6.43,
+    6.32,
+    5.88,
+    3.36
+   ],
+   "outer_top3": [
+    3,
+    4,
+    5
+   ],
+   "weakest_is_boat1_gap": 1.41,
+   "rules": [
+    "TOD-A"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": true,
+    "odds2t": false,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "02",
+   "venue": "戸田",
+   "race": 3,
+   "deadline": "11:39",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    4.72,
+    2.85,
+    5.98,
+    5.12,
+    5.52,
+    3.29
+   ],
+   "outer_top3": [
+    3,
+    5,
+    4
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "TOD-A"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": true,
+    "odds2t": false,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "02",
+   "venue": "戸田",
+   "race": 4,
+   "deadline": "12:06",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 3,
+   "boat_win": [
+    5.36,
+    6.8,
+    6.24,
+    3.72,
+    4.76,
+    3.81
+   ],
+   "outer_top3": [
+    2,
+    3,
+    5
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "TOD-A"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": true,
+    "odds2t": false,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "02",
+   "venue": "戸田",
+   "race": 5,
+   "deadline": "12:33",
+   "rname": "ウインウイン",
+   "is_final_day": false,
+   "rank1": 3,
+   "boat_win": [
+    5.06,
+    3.7,
+    5.27,
+    6.42,
+    4.33,
+    4.96
+   ],
+   "outer_top3": [
+    4,
+    3,
+    6
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "TOD-A"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": true,
+    "odds2t": false,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 1,
+   "deadline": "15:20",
+   "rname": "一般",
+   "is_final_day": true,
+   "rank1": 4,
+   "boat_win": [
+    3.97,
+    4.57,
+    3.97,
+    4.32,
+    1.36,
+    5.07
+   ],
+   "outer_top3": [
+    6,
+    2,
+    4
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 3,
+   "deadline": "16:09",
+   "rname": "一般",
+   "is_final_day": true,
+   "rank1": 6,
+   "boat_win": [
+    3.46,
+    5.17,
+    4.42,
+    4.74,
+    3.48,
+    6.03
+   ],
+   "outer_top3": [
+    6,
+    2,
+    4
+   ],
+   "weakest_is_boat1_gap": 0.02,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 4,
+   "deadline": "16:43",
+   "rname": "一般",
+   "is_final_day": true,
+   "rank1": 6,
+   "boat_win": [
+    3.63,
+    4.42,
+    4.54,
+    5.94,
+    5.02,
+    3.99
+   ],
+   "outer_top3": [
+    4,
+    5,
+    3
+   ],
+   "weakest_is_boat1_gap": 0.36,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 11,
+   "deadline": "20:07",
+   "rname": "特別選抜戦",
+   "is_final_day": true,
+   "rank1": 5,
+   "boat_win": [
+    5.11,
+    6.42,
+    7.51,
+    5.42,
+    5.74,
+    4.7
+   ],
+   "outer_top3": [
+    3,
+    2,
+    5
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  }
+ ]
+}
