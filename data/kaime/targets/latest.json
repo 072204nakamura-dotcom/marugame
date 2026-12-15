@@ -1,6 +1,455 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T18:00:18+09:00",
- "bfile_ok": false,
- "races": []
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T23:59:44+09:00",
+ "bfile_ok": true,
+ "races": [
+  {
+   "jcd": "22",
+   "venue": "福岡",
+   "race": 2,
+   "deadline": "11:15",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 6,
+   "boat_win": [
+    4.65,
+    4.75,
+    6.76,
+    4.84,
+    4.81,
+    5.05
+   ],
+   "outer_top3": [
+    3,
+    6,
+    4
+   ],
+   "weakest_is_boat1_gap": 0.1,
+   "rules": [
+    "FUK-B"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "22",
+   "venue": "福岡",
+   "race": 4,
+   "deadline": "12:15",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 5,
+   "boat_win": [
+    3.75,
+    6.52,
+    5.76,
+    5.51,
+    5.79,
+    3.7
+   ],
+   "outer_top3": [
+    2,
+    5,
+    3
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "FUK-B"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "22",
+   "venue": "福岡",
+   "race": 5,
+   "deadline": "12:48",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    4.72,
+    6.71,
+    5.26,
+    4.06,
+    5.72,
+    3.98
+   ],
+   "outer_top3": [
+    2,
+    5,
+    3
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "FUK-B"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "22",
+   "venue": "福岡",
+   "race": 6,
+   "deadline": "13:14",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 5,
+   "boat_win": [
+    4.83,
+    6.1,
+    5.16,
+    4.65,
+    6.63,
+    6.42
+   ],
+   "outer_top3": [
+    5,
+    6,
+    2
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "FUK-B"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "22",
+   "venue": "福岡",
+   "race": 7,
+   "deadline": "13:45",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 6,
+   "boat_win": [
+    4.49,
+    4.81,
+    6.7,
+    5.54,
+    6.11,
+    6.03
+   ],
+   "outer_top3": [
+    3,
+    5,
+    6
+   ],
+   "weakest_is_boat1_gap": 0.32,
+   "rules": [
+    "FUK-B"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "22",
+   "venue": "福岡",
+   "race": 9,
+   "deadline": "14:47",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    5.72,
+    6.66,
+    4.84,
+    4.9,
+    6.19,
+    5.79
+   ],
+   "outer_top3": [
+    2,
+    5,
+    6
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "FUK-B"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "22",
+   "venue": "福岡",
+   "race": 10,
+   "deadline": "15:19",
+   "rname": "予選特賞",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    5.51,
+    3.98,
+    5.98,
+    5.05,
+    6.1,
+    6.82
+   ],
+   "outer_top3": [
+    6,
+    5,
+    3
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "FUK-B"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 2,
+   "deadline": "15:45",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    4.45,
+    5.71,
+    4.97,
+    4.05,
+    5.55,
+    4.1
+   ],
+   "outer_top3": [
+    2,
+    5,
+    3
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "22",
+   "venue": "福岡",
+   "race": 11,
+   "deadline": "15:53",
+   "rname": "予選特選",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    5.82,
+    6.42,
+    6.11,
+    5.76,
+    4.75,
+    6.71
+   ],
+   "outer_top3": [
+    6,
+    2,
+    3
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "FUK-B"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 3,
+   "deadline": "16:08",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 6,
+   "boat_win": [
+    4.43,
+    5.61,
+    5.12,
+    5.43,
+    5.04,
+    5.68
+   ],
+   "outer_top3": [
+    6,
+    2,
+    4
+   ],
+   "weakest_is_boat1_gap": 0.61,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 5,
+   "deadline": "17:00",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    3.8,
+    4.83,
+    5.31,
+    3.44,
+    5.02,
+    2.06
+   ],
+   "outer_top3": [
+    3,
+    5,
+    2
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 7,
+   "deadline": "17:51",
+   "rname": "ざるうどん7",
+   "is_final_day": false,
+   "rank1": 5,
+   "boat_win": [
+    5.55,
+    5.77,
+    5.43,
+    6.2,
+    6.07,
+    5.67
+   ],
+   "outer_top3": [
+    4,
+    5,
+    2
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 9,
+   "deadline": "18:47",
+   "rname": "まるがめ特賞",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    5.3,
+    6.13,
+    7.71,
+    3.68,
+    3.8,
+    5.71
+   ],
+   "outer_top3": [
+    3,
+    2,
+    6
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 10,
+   "deadline": "19:19",
+   "rname": "蒼月まるる特",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    5.02,
+    8.38,
+    4.25,
+    3.26,
+    5.99,
+    5.04
+   ],
+   "outer_top3": [
+    2,
+    5,
+    6
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  }
+ ]
 }
