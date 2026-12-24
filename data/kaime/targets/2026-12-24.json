@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T09:30:04+09:00",
+ "bfile_ok": true,
+ "races": [
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 1,
+   "deadline": "15:19",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    3.77,
+    4.87,
+    4.33,
+    3.49,
+    4.23,
+    1.11
+   ],
+   "outer_top3": [
+    2,
+    3,
+    5
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 3,
+   "deadline": "16:11",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 4,
+   "boat_win": [
+    4.63,
+    4.36,
+    3.59,
+    7.14,
+    4.92,
+    5.03
+   ],
+   "outer_top3": [
+    4,
+    6,
+    5
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 4,
+   "deadline": "16:40",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 5,
+   "boat_win": [
+    4.29,
+    4.46,
+    5.81,
+    7.15,
+    1.88,
+    5.74
+   ],
+   "outer_top3": [
+    4,
+    3,
+    6
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "15",
+   "venue": "丸亀",
+   "race": 5,
+   "deadline": "17:06",
+   "rname": "予選",
+   "is_final_day": false,
+   "rank1": 5,
+   "boat_win": [
+    4.39,
+    4.23,
+    5.53,
+    7.22,
+    7.23,
+    5.72
+   ],
+   "outer_top3": [
+    5,
+    4,
+    6
+   ],
+   "weakest_is_boat1_gap": null,
+   "rules": [
+    "MAR-E"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": true,
+    "odds3f": false
+   }
+  },
+  {
+   "jcd": "20",
+   "venue": "若松",
+   "race": 12,
+   "deadline": "22:50",
+   "rname": "選抜戦A",
+   "is_final_day": true,
+   "rank1": 6,
+   "boat_win": [
+    4.04,
+    6.08,
+    5.8,
+    6.19,
+    6.58,
+    6.6
+   ],
+   "outer_top3": [
+    6,
+    5,
+    4
+   ],
+   "weakest_is_boat1_gap": 1.76,
+   "rules": [
+    "W1-Q"
+   ],
+   "needs": {
+    "wind": true,
+    "odds3t": false,
+    "odds2t": false,
+    "odds3f": true
+   }
+  }
+ ]
+}
