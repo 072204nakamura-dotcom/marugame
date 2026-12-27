@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "kaisai": true,
  "rno_table": [
   {
@@ -63,38 +63,241 @@
    "man": 15.1
   }
  ],
- "updated": "2026-12-27 08:22 JST",
- "nichime": 3,
+ "updated": "2026-12-28 08:27 JST",
+ "nichime": 4,
  "title": "第20回ヤクルトカッ",
  "races": [
   {
    "rno": 1,
    "rname": "ファーストB",
-   "deadline": "10:17",
-   "score": -6.5,
+   "deadline": "10:12",
+   "score": -6.0,
    "label": "鉄板1R",
    "policy": "イン頭固定が本線。穴狙いは見送り推奨。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
    "base_in1": 72.7,
    "boats": [
     {
      "teiban": 1,
-     "name": "津田陸翔",
-     "grade": "A1",
-     "jiriki": 69.2,
-     "st_avg": 0.169,
-     "motor2": 29.09,
+     "name": "渡辺空依",
+     "grade": "B1",
+     "jiriki": null,
+     "st_avg": 0.179,
+     "motor2": 37.21,
+     "badges": []
+    },
+    {
+     "teiban": 2,
+     "name": "東 潤樹",
+     "grade": "A2",
+     "jiriki": 46.9,
+     "st_avg": 0.16,
+     "motor2": 41.07,
+     "badges": []
+    },
+    {
+     "teiban": 3,
+     "name": "牧村俊輝",
+     "grade": "B1",
+     "jiriki": null,
+     "st_avg": 0.198,
+     "motor2": 57.14,
+     "badges": [
+      "ST遅め"
+     ]
+    },
+    {
+     "teiban": 4,
+     "name": "南野利騰",
+     "grade": "B1",
+     "jiriki": 24.1,
+     "st_avg": 0.158,
+     "motor2": 36.36,
+     "badges": []
+    },
+    {
+     "teiban": 5,
+     "name": "吉原快誓",
+     "grade": "B2",
+     "jiriki": null,
+     "st_avg": 0.18,
+     "motor2": 33.96,
+     "badges": []
+    },
+    {
+     "teiban": 6,
+     "name": "西川新太",
+     "grade": "B1",
+     "jiriki": 20.7,
+     "st_avg": 0.161,
+     "motor2": 36.84,
+     "badges": []
+    }
+   ]
+  },
+  {
+   "rno": 2,
+   "rname": "一般戦",
+   "deadline": "10:36",
+   "score": -1.0,
+   "label": "中間",
+   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
+   "base_in1": 49.5,
+   "boats": [
+    {
+     "teiban": 1,
+     "name": "松井洪弥",
+     "grade": "A2",
+     "jiriki": 60.0,
+     "st_avg": 0.11,
+     "motor2": 35.0,
+     "badges": []
+    },
+    {
+     "teiban": 2,
+     "name": "古川 健",
+     "grade": "B1",
+     "jiriki": 42.3,
+     "st_avg": 0.166,
+     "motor2": 32.08,
+     "badges": []
+    },
+    {
+     "teiban": 3,
+     "name": "田村美和",
+     "grade": "B1",
+     "jiriki": 11.1,
+     "st_avg": 0.178,
+     "motor2": 32.56,
+     "badges": []
+    },
+    {
+     "teiban": 4,
+     "name": "木場雄二",
+     "grade": "B1",
+     "jiriki": 72.4,
+     "st_avg": 0.171,
+     "motor2": 34.09,
+     "badges": []
+    },
+    {
+     "teiban": 5,
+     "name": "近藤来希",
+     "grade": "B2",
+     "jiriki": null,
+     "st_avg": 0.205,
+     "motor2": 32.73,
+     "badges": [
+      "ST遅め"
+     ]
+    },
+    {
+     "teiban": 6,
+     "name": "西村豪洋",
+     "grade": "B1",
+     "jiriki": 34.5,
+     "st_avg": 0.181,
+     "motor2": 42.11,
+     "badges": []
+    }
+   ]
+  },
+  {
+   "rno": 3,
+   "rname": "一般戦",
+   "deadline": "11:06",
+   "score": 3.0,
+   "label": "堅いか万舟",
+   "policy": "イン信頼と崩れの二択。オッズ次第で崩れ側へ。ヒモも内寄り優先。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
+   "base_in1": 47.1,
+   "boats": [
+    {
+     "teiban": 1,
+     "name": "鈴木章司",
+     "grade": "B1",
+     "jiriki": 13.0,
+     "st_avg": 0.172,
+     "motor2": 24.44,
      "badges": [
       "F持ち",
-      "逃げ厚"
+      "イン不安"
      ]
     },
     {
      "teiban": 2,
-     "name": "渡辺千草",
+     "name": "笠野友紀",
      "grade": "B1",
-     "jiriki": 8.3,
+     "jiriki": 20.0,
+     "st_avg": 0.226,
+     "motor2": 35.14,
+     "badges": [
+      "ST遅め"
+     ]
+    },
+    {
+     "teiban": 3,
+     "name": "小宮涼雅",
+     "grade": "B1",
+     "jiriki": null,
      "st_avg": 0.157,
-     "motor2": 30.91,
+     "motor2": 46.0,
+     "badges": []
+    },
+    {
+     "teiban": 4,
+     "name": "木村光宏",
+     "grade": "B1",
+     "jiriki": 41.9,
+     "st_avg": 0.143,
+     "motor2": 35.85,
+     "badges": []
+    },
+    {
+     "teiban": 5,
+     "name": "古澤光紀",
+     "grade": "A2",
+     "jiriki": 78.0,
+     "st_avg": 0.151,
+     "motor2": 37.25,
+     "badges": []
+    },
+    {
+     "teiban": 6,
+     "name": "出口飛龍",
+     "grade": "B2",
+     "jiriki": null,
+     "st_avg": 0.215,
+     "motor2": 28.3,
+     "badges": [
+      "ST遅め"
+     ]
+    }
+   ]
+  },
+  {
+   "rno": 4,
+   "rname": "一般戦",
+   "deadline": "11:31",
+   "score": -2.0,
+   "label": "中間",
+   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
+   "base_in1": 51.2,
+   "boats": [
+    {
+     "teiban": 1,
+     "name": "桐本康臣",
+     "grade": "A2",
+     "jiriki": 51.0,
+     "st_avg": 0.147,
+     "motor2": 29.17,
+     "badges": []
+    },
+    {
+     "teiban": 2,
+     "name": "花田和明",
+     "grade": "B1",
+     "jiriki": 64.5,
+     "st_avg": 0.178,
+     "motor2": 44.0,
      "badges": []
     },
     {
@@ -108,71 +311,73 @@
     },
     {
      "teiban": 4,
+     "name": "天野 誠",
+     "grade": "B1",
+     "jiriki": 30.4,
+     "st_avg": 0.183,
+     "motor2": 11.32,
+     "badges": []
+    },
+    {
+     "teiban": 5,
+     "name": "中澤里桜",
+     "grade": "B2",
+     "jiriki": null,
+     "st_avg": 0.218,
+     "motor2": 16.98,
+     "badges": [
+      "F持ち",
+      "ST遅め"
+     ]
+    },
+    {
+     "teiban": 6,
+     "name": "鋤柄貴俊",
+     "grade": "B1",
+     "jiriki": 34.3,
+     "st_avg": 0.163,
+     "motor2": 36.96,
+     "badges": []
+    }
+   ]
+  },
+  {
+   "rno": 5,
+   "rname": "一般戦",
+   "deadline": "12:00",
+   "score": 3.0,
+   "label": "堅いか万舟",
+   "policy": "イン信頼と崩れの二択。オッズ次第で崩れ側へ。ヒモも内寄り優先。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
+   "base_in1": 55.4,
+   "boats": [
+    {
+     "teiban": 1,
      "name": "松本一毅",
      "grade": "B1",
      "jiriki": 41.5,
      "st_avg": 0.191,
      "motor2": 20.93,
      "badges": [
-      "ST遅め"
-     ]
-    },
-    {
-     "teiban": 5,
-     "name": "小宮涼雅",
-     "grade": "B1",
-     "jiriki": null,
-     "st_avg": 0.157,
-     "motor2": 46.0,
-     "badges": []
-    },
-    {
-     "teiban": 6,
-     "name": "吉原快誓",
-     "grade": "B2",
-     "jiriki": null,
-     "st_avg": 0.18,
-     "motor2": 33.96,
-     "badges": []
-    }
-   ]
-  },
-  {
-   "rno": 2,
-   "rname": "一般戦",
-   "deadline": "10:44",
-   "score": 1.2,
-   "label": "中間",
-   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
-   "base_in1": 49.5,
-   "boats": [
-    {
-     "teiban": 1,
-     "name": "小林基樹",
-     "grade": "B1",
-     "jiriki": null,
-     "st_avg": 0.202,
-     "motor2": 41.46,
-     "badges": [
-      "ST遅め"
+      "ST遅め",
+      "イン不安"
      ]
     },
     {
      "teiban": 2,
-     "name": "出畑孝典",
-     "grade": "A2",
-     "jiriki": 60.0,
-     "st_avg": 0.169,
-     "motor2": 30.91,
+     "name": "村越 篤",
+     "grade": "B1",
+     "jiriki": 65.9,
+     "st_avg": 0.161,
+     "motor2": 17.14,
      "badges": []
     },
     {
      "teiban": 3,
-     "name": "柳沢 一",
-     "grade": "A1",
-     "jiriki": 66.7,
-     "st_avg": 0.149,
-     "motor2": 39.62,
+     "name": "平見真彦",
+     "grade": "A2",
+     "jiriki": 53.7,
+     "st_avg": 0.176,
+     "motor2": 32.69,
      "badges": []
     },
     {
@@ -188,228 +393,12 @@
     },
     {
      "teiban": 5,
-     "name": "海野康志",
-     "grade": "A1",
-     "jiriki": 76.8,
-     "st_avg": 0.133,
-     "motor2": 34.78,
-     "badges": [
-      "外に地力"
-     ]
-    },
-    {
-     "teiban": 6,
-     "name": "渡辺空依",
+     "name": "渡辺千草",
      "grade": "B1",
-     "jiriki": null,
-     "st_avg": 0.179,
-     "motor2": 37.21,
+     "jiriki": 8.3,
+     "st_avg": 0.157,
+     "motor2": 30.91,
      "badges": []
-    }
-   ]
-  },
-  {
-   "rno": 3,
-   "rname": "一般戦",
-   "deadline": "11:10",
-   "score": 2.3,
-   "label": "堅いか万舟",
-   "policy": "イン信頼と崩れの二択。オッズ次第で崩れ側へ。ヒモも内寄り優先。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
-   "base_in1": 47.1,
-   "boats": [
-    {
-     "teiban": 1,
-     "name": "鋤柄貴俊",
-     "grade": "B1",
-     "jiriki": 34.3,
-     "st_avg": 0.163,
-     "motor2": 36.96,
-     "badges": [
-      "イン不安"
-     ]
-    },
-    {
-     "teiban": 2,
-     "name": "村越 篤",
-     "grade": "B1",
-     "jiriki": 65.9,
-     "st_avg": 0.161,
-     "motor2": 17.14,
-     "badges": []
-    },
-    {
-     "teiban": 3,
-     "name": "松井洪弥",
-     "grade": "A2",
-     "jiriki": 60.0,
-     "st_avg": 0.11,
-     "motor2": 35.0,
-     "badges": [
-      "ST一撃"
-     ]
-    },
-    {
-     "teiban": 4,
-     "name": "東 潤樹",
-     "grade": "A2",
-     "jiriki": 46.9,
-     "st_avg": 0.16,
-     "motor2": 41.07,
-     "badges": []
-    },
-    {
-     "teiban": 5,
-     "name": "田村美和",
-     "grade": "B1",
-     "jiriki": 11.1,
-     "st_avg": 0.178,
-     "motor2": 32.56,
-     "badges": []
-    },
-    {
-     "teiban": 6,
-     "name": "中澤里桜",
-     "grade": "B2",
-     "jiriki": null,
-     "st_avg": 0.218,
-     "motor2": 16.98,
-     "badges": [
-      "F持ち",
-      "ST遅め"
-     ]
-    }
-   ]
-  },
-  {
-   "rno": 4,
-   "rname": "一般戦",
-   "deadline": "11:34",
-   "score": 0.0,
-   "label": "中間",
-   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
-   "base_in1": 51.2,
-   "boats": [
-    {
-     "teiban": 1,
-     "name": "南野利騰",
-     "grade": "B1",
-     "jiriki": 24.1,
-     "st_avg": 0.158,
-     "motor2": 36.36,
-     "badges": [
-      "イン不安"
-     ]
-    },
-    {
-     "teiban": 2,
-     "name": "桐本康臣",
-     "grade": "A2",
-     "jiriki": 51.0,
-     "st_avg": 0.147,
-     "motor2": 29.17,
-     "badges": []
-    },
-    {
-     "teiban": 3,
-     "name": "大串重幸",
-     "grade": "A2",
-     "jiriki": 55.6,
-     "st_avg": 0.19,
-     "motor2": 15.38,
-     "badges": [
-      "ST遅め"
-     ]
-    },
-    {
-     "teiban": 4,
-     "name": "西川新太",
-     "grade": "B1",
-     "jiriki": 20.7,
-     "st_avg": 0.161,
-     "motor2": 36.84,
-     "badges": []
-    },
-    {
-     "teiban": 5,
-     "name": "赤松咲香",
-     "grade": "B2",
-     "jiriki": null,
-     "st_avg": 0.179,
-     "motor2": 40.35,
-     "badges": []
-    },
-    {
-     "teiban": 6,
-     "name": "鈴木章司",
-     "grade": "B1",
-     "jiriki": 13.0,
-     "st_avg": 0.172,
-     "motor2": 24.44,
-     "badges": [
-      "F持ち"
-     ]
-    }
-   ]
-  },
-  {
-   "rno": 5,
-   "rname": "一般戦",
-   "deadline": "12:04",
-   "score": 2.2,
-   "label": "堅いか万舟",
-   "policy": "イン信頼と崩れの二択。オッズ次第で崩れ側へ。ヒモも内寄り優先。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
-   "base_in1": 55.4,
-   "boats": [
-    {
-     "teiban": 1,
-     "name": "西村豪洋",
-     "grade": "B1",
-     "jiriki": 34.5,
-     "st_avg": 0.181,
-     "motor2": 42.11,
-     "badges": [
-      "イン不安"
-     ]
-    },
-    {
-     "teiban": 2,
-     "name": "花田和明",
-     "grade": "B1",
-     "jiriki": 64.5,
-     "st_avg": 0.178,
-     "motor2": 44.0,
-     "badges": []
-    },
-    {
-     "teiban": 3,
-     "name": "畑田希咲",
-     "grade": "B1",
-     "jiriki": null,
-     "st_avg": 0.217,
-     "motor2": 19.15,
-     "badges": [
-      "ST遅め"
-     ]
-    },
-    {
-     "teiban": 4,
-     "name": "古川 健",
-     "grade": "B1",
-     "jiriki": 42.3,
-     "st_avg": 0.166,
-     "motor2": 32.08,
-     "badges": []
-    },
-    {
-     "teiban": 5,
-     "name": "中島孝平",
-     "grade": "A1",
-     "jiriki": 82.0,
-     "st_avg": 0.138,
-     "motor2": 33.96,
-     "badges": [
-      "外に地力"
-     ]
     },
     {
      "teiban": 6,
@@ -427,32 +416,25 @@
   {
    "rno": 6,
    "rname": "ランチタイム",
-   "deadline": "12:37",
-   "score": -3.5,
-   "label": "イン堅め",
-   "policy": "イン頭固定が本線。穴狙いは見送り推奨。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
+   "deadline": "12:24",
+   "score": -1.3,
+   "label": "中間",
+   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
    "base_in1": 60.8,
    "boats": [
     {
      "teiban": 1,
-     "name": "石川 諒",
-     "grade": "A2",
-     "jiriki": 58.8,
-     "st_avg": 0.131,
-     "motor2": 31.37,
-     "badges": []
+     "name": "牧村俊輝",
+     "grade": "B1",
+     "jiriki": null,
+     "st_avg": 0.198,
+     "motor2": 57.14,
+     "badges": [
+      "ST遅め"
+     ]
     },
     {
      "teiban": 2,
-     "name": "五反田忍",
-     "grade": "B1",
-     "jiriki": 50.0,
-     "st_avg": 0.169,
-     "motor2": 38.46,
-     "badges": []
-    },
-    {
-     "teiban": 3,
      "name": "近藤来希",
      "grade": "B2",
      "jiriki": null,
@@ -463,16 +445,137 @@
      ]
     },
     {
-     "teiban": 4,
-     "name": "吉田俊彦",
+     "teiban": 3,
+     "name": "出畑孝典",
      "grade": "A2",
-     "jiriki": 66.7,
-     "st_avg": 0.162,
-     "motor2": 46.0,
+     "jiriki": 60.0,
+     "st_avg": 0.169,
+     "motor2": 30.91,
+     "badges": []
+    },
+    {
+     "teiban": 4,
+     "name": "西村豪洋",
+     "grade": "B1",
+     "jiriki": 34.5,
+     "st_avg": 0.181,
+     "motor2": 42.11,
      "badges": []
     },
     {
      "teiban": 5,
+     "name": "津田陸翔",
+     "grade": "A1",
+     "jiriki": 69.2,
+     "st_avg": 0.169,
+     "motor2": 29.09,
+     "badges": [
+      "F持ち",
+      "外に地力"
+     ]
+    },
+    {
+     "teiban": 6,
+     "name": "南野利騰",
+     "grade": "B1",
+     "jiriki": 24.1,
+     "st_avg": 0.158,
+     "motor2": 36.36,
+     "badges": []
+    }
+   ]
+  },
+  {
+   "rno": 7,
+   "rname": "一般戦",
+   "deadline": "12:52",
+   "score": 0.5,
+   "label": "中間",
+   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
+   "base_in1": 46.8,
+   "boats": [
+    {
+     "teiban": 1,
+     "name": "数原 魁",
+     "grade": "A2",
+     "jiriki": 57.1,
+     "st_avg": 0.188,
+     "motor2": 35.19,
+     "badges": []
+    },
+    {
+     "teiban": 2,
+     "name": "赤松咲香",
+     "grade": "B2",
+     "jiriki": null,
+     "st_avg": 0.179,
+     "motor2": 40.35,
+     "badges": []
+    },
+    {
+     "teiban": 3,
+     "name": "鈴木章司",
+     "grade": "B1",
+     "jiriki": 13.0,
+     "st_avg": 0.172,
+     "motor2": 24.44,
+     "badges": [
+      "F持ち"
+     ]
+    },
+    {
+     "teiban": 4,
+     "name": "吉原快誓",
+     "grade": "B2",
+     "jiriki": null,
+     "st_avg": 0.18,
+     "motor2": 33.96,
+     "badges": []
+    },
+    {
+     "teiban": 5,
+     "name": "木村光宏",
+     "grade": "B1",
+     "jiriki": 41.9,
+     "st_avg": 0.143,
+     "motor2": 35.85,
+     "badges": []
+    },
+    {
+     "teiban": 6,
+     "name": "小林基樹",
+     "grade": "B1",
+     "jiriki": null,
+     "st_avg": 0.202,
+     "motor2": 41.46,
+     "badges": [
+      "ST遅め"
+     ]
+    }
+   ]
+  },
+  {
+   "rno": 8,
+   "rname": "一般戦",
+   "deadline": "13:24",
+   "score": -4.0,
+   "label": "イン堅め",
+   "policy": "イン頭固定が本線。穴狙いは見送り推奨。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
+   "base_in1": 51.5,
+   "boats": [
+    {
+     "teiban": 1,
+     "name": "柳沢 一",
+     "grade": "A1",
+     "jiriki": 66.7,
+     "st_avg": 0.149,
+     "motor2": 39.62,
+     "badges": [
+      "逃げ厚"
+     ]
+    },
+    {
+     "teiban": 2,
      "name": "天野 誠",
      "grade": "B1",
      "jiriki": 30.4,
@@ -481,12 +584,112 @@
      "badges": []
     },
     {
-     "teiban": 6,
-     "name": "牧村俊輝",
+     "teiban": 3,
+     "name": "渡辺空依",
      "grade": "B1",
      "jiriki": null,
-     "st_avg": 0.198,
-     "motor2": 57.14,
+     "st_avg": 0.179,
+     "motor2": 37.21,
+     "badges": []
+    },
+    {
+     "teiban": 4,
+     "name": "笠野友紀",
+     "grade": "B1",
+     "jiriki": 20.0,
+     "st_avg": 0.226,
+     "motor2": 35.14,
+     "badges": [
+      "ST遅め"
+     ]
+    },
+    {
+     "teiban": 5,
+     "name": "出口飛龍",
+     "grade": "B2",
+     "jiriki": null,
+     "st_avg": 0.215,
+     "motor2": 28.3,
+     "badges": [
+      "ST遅め"
+     ]
+    },
+    {
+     "teiban": 6,
+     "name": "木場雄二",
+     "grade": "B1",
+     "jiriki": 72.4,
+     "st_avg": 0.171,
+     "motor2": 34.09,
+     "badges": []
+    }
+   ]
+  },
+  {
+   "rno": 9,
+   "rname": "一般特選",
+   "deadline": "13:49",
+   "score": 0.5,
+   "label": "中間",
+   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
+   "base_in1": 53.2,
+   "boats": [
+    {
+     "teiban": 1,
+     "name": "西川新太",
+     "grade": "B1",
+     "jiriki": 20.7,
+     "st_avg": 0.161,
+     "motor2": 36.84,
+     "badges": [
+      "イン不安"
+     ]
+    },
+    {
+     "teiban": 2,
+     "name": "明石正之",
+     "grade": "B1",
+     "jiriki": 45.2,
+     "st_avg": 0.146,
+     "motor2": 46.67,
+     "badges": []
+    },
+    {
+     "teiban": 3,
+     "name": "東 潤樹",
+     "grade": "A2",
+     "jiriki": 46.9,
+     "st_avg": 0.16,
+     "motor2": 41.07,
+     "badges": []
+    },
+    {
+     "teiban": 4,
+     "name": "田村美和",
+     "grade": "B1",
+     "jiriki": 11.1,
+     "st_avg": 0.178,
+     "motor2": 32.56,
+     "badges": []
+    },
+    {
+     "teiban": 5,
+     "name": "西村仁吾",
+     "grade": "B2",
+     "jiriki": null,
+     "st_avg": 0.23,
+     "motor2": 41.82,
+     "badges": [
+      "ST遅め"
+     ]
+    },
+    {
+     "teiban": 6,
+     "name": "畑田希咲",
+     "grade": "B1",
+     "jiriki": null,
+     "st_avg": 0.217,
+     "motor2": 19.15,
      "badges": [
       "ST遅め"
      ]
@@ -494,21 +697,21 @@
    ]
   },
   {
-   "rno": 7,
-   "rname": "一般戦",
-   "deadline": "13:05",
-   "score": -1.5,
-   "label": "中間",
-   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
-   "base_in1": 46.8,
+   "rno": 10,
+   "rname": "選抜戦",
+   "deadline": "14:16",
+   "score": -4.0,
+   "label": "イン堅め",
+   "policy": "イン頭固定が本線。穴狙いは見送り推奨。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
+   "base_in1": 55.0,
    "boats": [
     {
      "teiban": 1,
-     "name": "木場雄二",
-     "grade": "B1",
-     "jiriki": 72.4,
-     "st_avg": 0.171,
-     "motor2": 34.09,
+     "name": "古澤光紀",
+     "grade": "A2",
+     "jiriki": 78.0,
+     "st_avg": 0.151,
+     "motor2": 37.25,
      "badges": [
       "逃げ厚"
      ]
@@ -524,198 +727,15 @@
     },
     {
      "teiban": 3,
-     "name": "古澤光紀",
-     "grade": "A2",
-     "jiriki": 78.0,
-     "st_avg": 0.151,
-     "motor2": 37.25,
-     "badges": []
-    },
-    {
-     "teiban": 4,
-     "name": "小林基樹",
+     "name": "村越 篤",
      "grade": "B1",
-     "jiriki": null,
-     "st_avg": 0.202,
-     "motor2": 41.46,
-     "badges": [
-      "ST遅め"
-     ]
-    },
-    {
-     "teiban": 5,
-     "name": "中澤里桜",
-     "grade": "B2",
-     "jiriki": null,
-     "st_avg": 0.218,
-     "motor2": 16.98,
-     "badges": [
-      "F持ち",
-      "ST遅め"
-     ]
-    },
-    {
-     "teiban": 6,
-     "name": "松本一毅",
-     "grade": "B1",
-     "jiriki": 41.5,
-     "st_avg": 0.191,
-     "motor2": 20.93,
-     "badges": [
-      "ST遅め"
-     ]
-    }
-   ]
-  },
-  {
-   "rno": 8,
-   "rname": "一般戦",
-   "deadline": "13:31",
-   "score": -2.0,
-   "label": "中間",
-   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
-   "base_in1": 51.5,
-   "boats": [
-    {
-     "teiban": 1,
-     "name": "数原 魁",
-     "grade": "A2",
-     "jiriki": 57.1,
-     "st_avg": 0.188,
-     "motor2": 35.19,
-     "badges": []
-    },
-    {
-     "teiban": 2,
-     "name": "木村光宏",
-     "grade": "B1",
-     "jiriki": 41.9,
-     "st_avg": 0.143,
-     "motor2": 35.85,
-     "badges": []
-    },
-    {
-     "teiban": 3,
-     "name": "西川新太",
-     "grade": "B1",
-     "jiriki": 20.7,
+     "jiriki": 65.9,
      "st_avg": 0.161,
-     "motor2": 36.84,
+     "motor2": 17.14,
      "badges": []
     },
     {
      "teiban": 4,
-     "name": "鋤柄貴俊",
-     "grade": "B1",
-     "jiriki": 34.3,
-     "st_avg": 0.163,
-     "motor2": 36.96,
-     "badges": []
-    },
-    {
-     "teiban": 5,
-     "name": "明石正之",
-     "grade": "B1",
-     "jiriki": 45.2,
-     "st_avg": 0.146,
-     "motor2": 46.67,
-     "badges": []
-    },
-    {
-     "teiban": 6,
-     "name": "出口飛龍",
-     "grade": "B2",
-     "jiriki": null,
-     "st_avg": 0.215,
-     "motor2": 28.3,
-     "badges": [
-      "ST遅め"
-     ]
-    }
-   ]
-  },
-  {
-   "rno": 9,
-   "rname": "一般戦",
-   "deadline": "13:59",
-   "score": 0.0,
-   "label": "中間",
-   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
-   "base_in1": 53.2,
-   "boats": [
-    {
-     "teiban": 1,
-     "name": "畑田希咲",
-     "grade": "B1",
-     "jiriki": null,
-     "st_avg": 0.217,
-     "motor2": 19.15,
-     "badges": [
-      "ST遅め"
-     ]
-    },
-    {
-     "teiban": 2,
-     "name": "田村美和",
-     "grade": "B1",
-     "jiriki": 11.1,
-     "st_avg": 0.178,
-     "motor2": 32.56,
-     "badges": []
-    },
-    {
-     "teiban": 3,
-     "name": "赤松咲香",
-     "grade": "B2",
-     "jiriki": null,
-     "st_avg": 0.179,
-     "motor2": 40.35,
-     "badges": []
-    },
-    {
-     "teiban": 4,
-     "name": "渡辺千草",
-     "grade": "B1",
-     "jiriki": 8.3,
-     "st_avg": 0.157,
-     "motor2": 30.91,
-     "badges": []
-    },
-    {
-     "teiban": 5,
-     "name": "笠野友紀",
-     "grade": "B1",
-     "jiriki": 20.0,
-     "st_avg": 0.226,
-     "motor2": 35.14,
-     "badges": [
-      "ST遅め"
-     ]
-    },
-    {
-     "teiban": 6,
-     "name": "林 風音",
-     "grade": "B2",
-     "jiriki": null,
-     "st_avg": 0.196,
-     "motor2": 26.92,
-     "badges": [
-      "ST遅め"
-     ]
-    }
-   ]
-  },
-  {
-   "rno": 10,
-   "rname": "準優勝戦",
-   "deadline": "14:26",
-   "score": -2.0,
-   "label": "中間",
-   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
-   "base_in1": 55.0,
-   "boats": [
-    {
-     "teiban": 1,
      "name": "小宮涼雅",
      "grade": "B1",
      "jiriki": null,
@@ -724,36 +744,48 @@
      "badges": []
     },
     {
-     "teiban": 2,
-     "name": "大串重幸",
+     "teiban": 5,
+     "name": "松井洪弥",
      "grade": "A2",
-     "jiriki": 55.6,
-     "st_avg": 0.19,
-     "motor2": 15.38,
+     "jiriki": 60.0,
+     "st_avg": 0.11,
+     "motor2": 35.0,
+     "badges": []
+    },
+    {
+     "teiban": 6,
+     "name": "桐本康臣",
+     "grade": "A2",
+     "jiriki": 51.0,
+     "st_avg": 0.147,
+     "motor2": 29.17,
+     "badges": []
+    }
+   ]
+  },
+  {
+   "rno": 11,
+   "rname": "選抜戦",
+   "deadline": "14:44",
+   "score": -2.8,
+   "label": "中間",
+   "policy": "特筆材料薄。無理せず他レースへ。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
+   "base_in1": 68.8,
+   "boats": [
+    {
+     "teiban": 1,
+     "name": "津田陸翔",
+     "grade": "A1",
+     "jiriki": 69.2,
+     "st_avg": 0.169,
+     "motor2": 29.09,
      "badges": [
-      "ST遅め"
+      "F持ち",
+      "逃げ厚"
      ]
     },
     {
-     "teiban": 3,
-     "name": "古川 健",
-     "grade": "B1",
-     "jiriki": 42.3,
-     "st_avg": 0.166,
-     "motor2": 32.08,
-     "badges": []
-    },
-    {
-     "teiban": 4,
-     "name": "五反田忍",
-     "grade": "B1",
-     "jiriki": 50.0,
-     "st_avg": 0.169,
-     "motor2": 38.46,
-     "badges": []
-    },
-    {
-     "teiban": 5,
+     "teiban": 2,
      "name": "出畑孝典",
      "grade": "A2",
      "jiriki": 60.0,
@@ -762,24 +794,53 @@
      "badges": []
     },
     {
-     "teiban": 6,
-     "name": "村越 篤",
+     "teiban": 3,
+     "name": "数原 魁",
+     "grade": "A2",
+     "jiriki": 57.1,
+     "st_avg": 0.188,
+     "motor2": 35.19,
+     "badges": []
+    },
+    {
+     "teiban": 4,
+     "name": "花田和明",
      "grade": "B1",
-     "jiriki": 65.9,
-     "st_avg": 0.161,
-     "motor2": 17.14,
+     "jiriki": 64.5,
+     "st_avg": 0.178,
+     "motor2": 44.0,
+     "badges": []
+    },
+    {
+     "teiban": 5,
+     "name": "柳沢 一",
+     "grade": "A1",
+     "jiriki": 66.7,
+     "st_avg": 0.149,
+     "motor2": 39.62,
+     "badges": [
+      "外に地力"
+     ]
+    },
+    {
+     "teiban": 6,
+     "name": "古川 健",
+     "grade": "B1",
+     "jiriki": 42.3,
+     "st_avg": 0.166,
+     "motor2": 32.08,
      "badges": []
     }
    ]
   },
   {
-   "rno": 11,
-   "rname": "準優勝戦",
-   "deadline": "14:57",
-   "score": -4.2,
+   "rno": 12,
+   "rname": "優勝戦",
+   "deadline": "15:32",
+   "score": -5.0,
    "label": "イン堅め",
    "policy": "イン頭固定が本線。穴狙いは見送り推奨。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
-   "base_in1": 68.8,
+   "base_in1": 70.9,
    "boats": [
     {
      "teiban": 1,
@@ -794,42 +855,40 @@
     },
     {
      "teiban": 2,
-     "name": "柳沢 一",
+     "name": "海野康志",
      "grade": "A1",
-     "jiriki": 66.7,
-     "st_avg": 0.149,
-     "motor2": 39.62,
+     "jiriki": 76.8,
+     "st_avg": 0.133,
+     "motor2": 34.78,
      "badges": []
     },
     {
      "teiban": 3,
-     "name": "津田陸翔",
-     "grade": "A1",
-     "jiriki": 69.2,
+     "name": "五反田忍",
+     "grade": "B1",
+     "jiriki": 50.0,
      "st_avg": 0.169,
-     "motor2": 29.09,
-     "badges": [
-      "F持ち"
-     ]
+     "motor2": 38.46,
+     "badges": []
     },
     {
      "teiban": 4,
-     "name": "松井洪弥",
+     "name": "大串重幸",
      "grade": "A2",
-     "jiriki": 60.0,
-     "st_avg": 0.11,
-     "motor2": 35.0,
+     "jiriki": 55.6,
+     "st_avg": 0.19,
+     "motor2": 15.38,
      "badges": [
-      "ST一撃"
+      "ST遅め"
      ]
     },
     {
      "teiban": 5,
-     "name": "平見真彦",
+     "name": "吉田俊彦",
      "grade": "A2",
-     "jiriki": 53.7,
-     "st_avg": 0.176,
-     "motor2": 32.69,
+     "jiriki": 66.7,
+     "st_avg": 0.162,
+     "motor2": 46.0,
      "badges": []
     },
     {
@@ -839,73 +898,6 @@
      "jiriki": 58.8,
      "st_avg": 0.131,
      "motor2": 31.37,
-     "badges": []
-    }
-   ]
-  },
-  {
-   "rno": 12,
-   "rname": "準優勝戦",
-   "deadline": "15:28",
-   "score": -5.0,
-   "label": "イン堅め",
-   "policy": "イン頭固定が本線。穴狙いは見送り推奨。 直前確認：北東/東の風2m以上なら穴側へ加点（−5.8pt効果・暫定採用）。",
-   "base_in1": 70.9,
-   "boats": [
-    {
-     "teiban": 1,
-     "name": "海野康志",
-     "grade": "A1",
-     "jiriki": 76.8,
-     "st_avg": 0.133,
-     "motor2": 34.78,
-     "badges": [
-      "逃げ厚"
-     ]
-    },
-    {
-     "teiban": 2,
-     "name": "古澤光紀",
-     "grade": "A2",
-     "jiriki": 78.0,
-     "st_avg": 0.151,
-     "motor2": 37.25,
-     "badges": []
-    },
-    {
-     "teiban": 3,
-     "name": "吉田俊彦",
-     "grade": "A2",
-     "jiriki": 66.7,
-     "st_avg": 0.162,
-     "motor2": 46.0,
-     "badges": []
-    },
-    {
-     "teiban": 4,
-     "name": "花田和明",
-     "grade": "B1",
-     "jiriki": 64.5,
-     "st_avg": 0.178,
-     "motor2": 44.0,
-     "badges": []
-    },
-    {
-     "teiban": 5,
-     "name": "数原 魁",
-     "grade": "A2",
-     "jiriki": 57.1,
-     "st_avg": 0.188,
-     "motor2": 35.19,
-     "badges": []
-    },
-    {
-     "teiban": 6,
-     "name": "桐本康臣",
-     "grade": "A2",
-     "jiriki": 51.0,
-     "st_avg": 0.147,
-     "motor2": 29.17,
      "badges": []
     }
    ]
